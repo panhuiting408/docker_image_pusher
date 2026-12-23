@@ -6,10 +6,4 @@
 #--platform=linux/arm64 xiaoyaliu/alist
 
 #####
-docker.io/library/knative-queue:v1.16.3
-docker.io/library/knative-activator:v1.16.3
-docker.io/library/knative-autoscaler:v1.16.3
-docker.io/library/knative-controller:v1.16.3
-docker.io/library/knative-webhook:v1.16.3
-docker.io/library/knative-istio-proxyv2:1.22.2
-docker.io/library/knative-istio-pilot:1.22.2
+molyheci/dataflow:cu124
